@@ -11,7 +11,7 @@ By configuring Homey as a controller in your ESP Easy unit, you allow Homey to r
   api/app/nl.joolee.homey.espeasy/?i=%ip%&m=%mac%&t=%tskname%&x=%id%&k=%valname%&v=%value%
 * Check "Enabled" and click "Submit"
 
-That's all you need! You can now pair the unit with Homey from the Homey app.
+If you don't have any devices connected yet, I recommend adding a "System info" device to help you find out if you set up everything correctly.
 
 More information about controllers can be found on the Easy ESP Wiki:  
 https://www.letscontrolit.com/wiki/index.php/EasyProtocols
