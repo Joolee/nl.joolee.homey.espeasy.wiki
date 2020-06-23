@@ -12,3 +12,4 @@ Follow these steps to start using ESP Easy together with Homey:
 4. [Add a "System info" device](4.-Add-a-"System-info"-device)
 5. [Add unit to Homey](5.-Add-unit-to-Homey)
 6. [Add sensor to Homey](6.-Add-sensor-to-Homey)
+7. [Add GPIO device](7.-Add-GPIO-device)
