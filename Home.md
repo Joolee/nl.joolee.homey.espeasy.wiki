@@ -7,3 +7,6 @@ As my own use cases are limited, I need your input for Supporting more boards, d
 
 Follow these steps to start using ESP Easy together with Homey:
 1. [Install ESP Easy](1.-Install-ESP-Easy)
+2. [Install the Homey app](2.-Install-the-Homey-app)
+3. [Configure Homey as controller](3.-Configure-Homey-as-controller)
+4. [Add a "System info" device](4.-Add-a-"System-info"-device)
