@@ -9,4 +9,4 @@ Most devices won't be that hard to support as long as you can add them to ESP Ea
 
 Make sure to write down the settings you use and include them with the crash report!
 
-You can submit the crash report ID's by making a [new issue on Github](/Joolee/nl.joolee.homey.espeasy/issues/new) (preferred) or posting it in the [forum](https://community.athom.com/t/esp-easy/30381. Please also include the contents of your http://&lt;ESP IP&gt;/json file.)
+You can submit the crash report ID's by making a [new issue on Github](/Joolee/nl.joolee.homey.espeasy/issues/new) (preferred) or posting it in the [forum](https://community.athom.com/t/esp-easy/30381. Please don't forget to include the contents of your http://&lt;ESP IP&gt;/json file.)
