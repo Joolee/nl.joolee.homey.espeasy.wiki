@@ -1,4 +1,4 @@
-Most devices won't be that hard to support as long as you can add them to ESP Easy but I do need your help! Of course, I can't own all device types ESP Easy supports so I need some information about your setup:
+Most devices won't be that hard to support as long as you can add them to ESP Easy! Of course, I can't own all device types ESP Easy supports so I need some information about your setup:
 
 1. [Configure Homey as controller in your ESP Easy unit.](https://github.com/Joolee/nl.joolee.homey.espeasy/wiki/3.-Configure-Homey-as-controller) (If you haven't done so already
 2. Configure your device the way you need it in ESP Easy
