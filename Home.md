@@ -14,7 +14,7 @@ Follow these steps to start using ESP Easy together with Homey:
 * Read this Wiki
 * Get support in the [Forum](https://community.athom.com/t/esp-easy/30381)
 * Report issues or feature requests in the [bug tracker](/Joolee/nl.joolee.homey.espeasy/issues)
-* [Get a new device supported](https://github.com/Joolee/nl.joolee.homey.espeasy/wiki/Get-new-device-supported)
+* [Get a new device supported](Get-new-device-supported)
 
 # Supported boards
 The app has been developed and tested on a NodeMCU V3 board, if you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a feature request!
