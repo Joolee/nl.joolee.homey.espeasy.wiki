@@ -53,3 +53,4 @@ You can use the following shortcuts to access the Wiki:
 * https://git.io/homey-esp-wiki
 * https://git.io/homey-esp-controller
 * https://git.io/homey-esp-sysinfo
+* https://git.io/homey-esp-idxs
