@@ -47,3 +47,9 @@ Support for GPIO output devices (boolean, pulse, pwm, rtttl and tone) and input 
 	* P044 Communication - P1 Wifi Gateway
 
 As my own use cases are limited, I need your input for Supporting more boards, devices and languages. [Read here](Get-new-device-supported) how you can help me!
+
+# Shortcuts to the Wiki
+You can use the following shortcuts to access the Wiki:
+* https://git.io/homey-esp-wiki
+* https://git.io/homey-esp-controller
+* https://git.io/homey-esp-sysinfo
