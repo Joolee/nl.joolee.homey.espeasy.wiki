@@ -8,4 +8,4 @@ Configuring a controller is not the whole story. When you add a sensor, the conf
 # What is the IDX?
 A controller needs some way to identify your sensors, it uses the IDX for that. Homey identifies your sensors by using the MAC address of the ESP unit and the IDX value you configure for the device. You can use any numeric value you feel like as the IDX*, just remember that it should be unique per controller (you can give a device the same IDX for both Domoticz and Homey) and you cannot change it afterwards. For simplicity's sake, I recommend either using the device or "task" number as IDX value or using the same value as Domoticz if you use that.
 
-\* The value "0" is a bit special, it means you haven't configured a unique number yet. Homey will give you an error when you try to add a device with IDX 0.
+\* The value "0" is a bit special, it means you haven't configured a unique number yet. Homey will give you an error when you try to add a device with IDX 0 and send you to this page 😃 
