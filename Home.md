@@ -28,11 +28,12 @@ Support for GPIO output devices (boolean, pulse, pwm, rtttl and tone) and input 
 	* P033 Generic - Dummy Device (Possible values -1, 0 and 1. See the [Wiki](6.-Add-sensor-to-Homey#user-content-whats-next) for more information)
 * Analog Input
 	* P002 Analog input - internal
-	* P060 Analog input - MCP3221 [TESTING]
 	* P060 Analog input - MCP3221
 	* P025 Analog input - ADS1115
 	* P007 Analog input - PCF8591
-* Environment (Temperature, pressure, humidity) (Mostly untested!)
+* Pulse Counter
+	* P003 Generic - Pulse counter
+* Environment (Temperature, pressure, humidity)
 	* P006 Environment - BMP085/180
 	* P028 Environment - BMx280
 	* P005 Environment - DHT11/12/22 SONOFF2301/7021
