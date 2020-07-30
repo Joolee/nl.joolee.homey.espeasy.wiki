@@ -1,3 +1,5 @@
+<img align="right" src="https://github.com/Joolee/nl.joolee.homey.espeasy/raw/master/assets/images/small.png">
+
 [ESP Easy](https://www.letscontrolit.com/wiki/index.php?title=ESPEasy) is a firmware for ESP8266 boards like the WeMos D1 and NodeMCU. It allows you to quickly make custom devices with switches, sensors and other hardware for use in Domotica setups. [Homey](https://homey.app/) is a Domotica controller with support for a bunch of different protocols. This app binds them together by adding support to Homey for connecting with ESP Easy units.
 
 # Usage
@@ -17,7 +19,7 @@ Follow these steps to start using ESP Easy together with Homey:
 * [Get a new device supported](Get-new-device-supported)
 
 # Supported boards
-The app has been developed and tested for NodeMCU V3 and NodeMCU ESP32 boards but it should work with all boards. The board below have their pin-layout listed in the GPIO pairing wizards and block potentially problematic pins from being used, you can select the board from a unit settings page.
+The app has been developed and tested for NodeMCU V3 and NodeMCU ESP32 boards but it should work with all boards. The board below have their pin-layout listed in the GPIO pairing wizards and block potentially problematic pins from being used.
 Additionally, two 'All ports' dummy boards can be selected to simply allow all ports to be selected.
 * NodeMCU V3
 * Wemos D1 Mini
@@ -26,7 +28,8 @@ Additionally, two 'All ports' dummy boards can be selected to simply allow all p
 * ESP32 (All ports)
 * ESP8266 (All ports)
 
-If you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a feature request!
+you can select the board from a unit settings page.
+If you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a [feature request](/Joolee/nl.joolee.homey.espeasy/issues)!
 
 # Supported devices
 ## GPIO output devices
