@@ -1,4 +1,4 @@
-# Supported boards
+# ESP Boards
 The app has been developed and tested for NodeMCU V3 and NodeMCU ESP32 boards but it should work with all boards. The board below have their pin-layout listed in the GPIO pairing wizards and block potentially problematic pins from being used.
 Additionally, two 'All ports' dummy boards can be selected to simply allow all ports to be selected.
 * NodeMCU V3
@@ -11,7 +11,7 @@ Additionally, two 'All ports' dummy boards can be selected to simply allow all p
 you can select the board from a unit settings page.
 If you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a [feature request](/Joolee/nl.joolee.homey.espeasy/issues)!
 
-# Supported devices
+# Sensors and actuators
 ## GPIO output devices
 * Boolean
 * Pulse
