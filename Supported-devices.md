@@ -46,6 +46,7 @@ If you run into any problems with other boards or want to have the pin-layout di
 	* P031 Environment - SHT1X
 	* P014 Environment - SI7021/HTU21D
 	* P039 Environment - Thermocouple
+	* P033 Generic - Dummy Device
 * P1 Energy Meter (http://www.esp8266thingies.nl/wp/)
 	* P044 Communication - P1 Wifi Gateway
 
