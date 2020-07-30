@@ -1,0 +1,1 @@
+You can find more support in the [Forum](https://community.athom.com/t/esp-easy/30381)
