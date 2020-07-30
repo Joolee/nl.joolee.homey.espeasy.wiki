@@ -17,10 +17,29 @@ Follow these steps to start using ESP Easy together with Homey:
 * [Get a new device supported](Get-new-device-supported)
 
 # Supported boards
-The app has been developed and tested on a NodeMCU V3 board, if you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a feature request!
+The app has been developed and tested for NodeMCU V3 and NodeMCU ESP32 boards but it should work with all boards. The board below have their pin-layout listed in the GPIO pairing wizards and block potentially problematic pins from being used, you can select the board from a unit settings page.
+Additionally, two 'All ports' dummy boards can be selected to simply allow all ports to be selected.
+* NodeMCU V3
+* Wemos D1 Mini
+* NodeMCU ESP32
+* Lolin32 OLED
+* ESP32 (All ports)
+* ESP8266 (All ports)
+
+If you run into any problems with other boards or want to have the pin-layout displayed in the GPIO pairing wizard, let me know in a feature request!
 
 # Supported devices
-Support for GPIO output devices (boolean, pulse, pwm, rtttl and tone) and input devices:
+## GPIO output devices
+* Boolean
+* Pulse
+* PWM
+* RTTTL
+* Tone
+
+## Extension boards
+* MCP23017 (16x extra GPIO input/output pins)
+
+## Input devices
 * Switch Input (Only in "Switch" mode, type "Normal switch" and no special events)
 	* P001 Switch input - Switch
 	* P009 Switch input - MCP23017
