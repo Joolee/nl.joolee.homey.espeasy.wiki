@@ -47,7 +47,7 @@ If you run into any problems with other boards or want to have the pin-layout di
 	* P014 Environment - SI7021/HTU21D
 	* P039 Environment - Thermocouple
 	* P033 Generic - Dummy Device
-* P1 Energy Meter (http://www.esp8266thingies.nl/wp/)
+* P1 Energy Meter (Dutch energy meters, read: http://www.esp8266thingies.nl/)
 	* P044 Communication - P1 Wifi Gateway
 
 As my own use cases are limited, I need your input for Supporting more boards, devices and languages. [Read here](Get-new-device-supported) how you can help me!
