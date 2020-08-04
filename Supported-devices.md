@@ -35,6 +35,10 @@ If you run into any problems with other boards or want to have the pin-layout di
 	* P007 Analog input - PCF8591
 * Pulse Counter
 	* P003 Generic - Pulse counter
+* Gasses
+	* P049 Gases - CO2 MH-Z19
+ 	* P083 Gases - Gasses - SGP30
+ 	* P090 Gases - Gases - CCS811 TVOC/eCO2
 * Environment (Temperature, pressure, humidity)
 	* P006 Environment - BMP085/180
 	* P028 Environment - BMx280
