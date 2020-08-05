@@ -22,6 +22,8 @@ If you run into any problems with other boards or want to have the pin-layout di
 ## Extension boards
 * MCP23017 (16x extra GPIO input/output pins)
 
+You can enable extension boards in the unit setting page.
+
 ## Input devices
 * Switch Input (Only in "Switch" mode, type "Normal switch" and no special events)
 	* P001 Switch input - Switch
