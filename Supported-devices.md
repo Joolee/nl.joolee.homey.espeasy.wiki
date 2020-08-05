@@ -30,17 +30,21 @@ You can enable extension boards in the unit setting page.
 	* P009 Switch input - MCP23017
 	* P019 Switch input - PCF8574
 	* P033 Generic - Dummy Device (Possible values -1, 0 and 1. See the [Wiki](6.-Add-sensor-to-Homey#user-content-whats-next) for more information)
+
 * Analog Input
 	* P002 Analog input - internal
 	* P060 Analog input - MCP3221
 	* P025 Analog input - ADS1115
 	* P007 Analog input - PCF8591
+
 * Pulse Counter
 	* P003 Generic - Pulse counter
+
 * Gasses
 	* P049 Gases - CO2 MH-Z19
  	* P090 Gases - CCS811 TVOC/eCO2
  	* P083 Gasses - SGP30
+
 * Environment (Temperature, pressure, humidity)
 	* P006 Environment - BMP085/180
 	* P028 Environment - BMx280
@@ -53,6 +57,7 @@ You can enable extension boards in the unit setting page.
 	* P014 Environment - SI7021/HTU21D
 	* P039 Environment - Thermocouple
 	* P033 Generic - Dummy Device
+
 * P1 Energy Meter (Dutch energy meters, read: http://www.esp8266thingies.nl/)
 	* P044 Communication - P1 Wifi Gateway
 
