@@ -39,8 +39,8 @@ You can enable extension boards in the unit setting page.
 	* P003 Generic - Pulse counter
 * Gasses
 	* P049 Gases - CO2 MH-Z19
- 	* P083 Gases - Gasses - SGP30
- 	* P090 Gases - Gases - CCS811 TVOC/eCO2
+ 	* P090 Gases - CCS811 TVOC/eCO2
+ 	* P083 Gasses - SGP30
 * Environment (Temperature, pressure, humidity)
 	* P006 Environment - BMP085/180
 	* P028 Environment - BMx280
