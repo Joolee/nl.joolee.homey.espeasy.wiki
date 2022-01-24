@@ -1,0 +1,2 @@
+# Creating new capabilities
+Make sure any input devices have compatible 'capability_changed' definitions in their driver.flow.compose.json file. A user can select the new capability as a display option when adding the device. Check the this.values.capability value in driver.js to find out what capabilities are considered compatible.
