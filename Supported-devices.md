@@ -25,7 +25,7 @@ If you run into any problems with other boards or want to have the pin-layout di
 You can enable extension boards in the unit setting page.
 
 ## Input devices
-* Switch Input (Only in "Switch" mode, type "Normal switch" and no special events)
+* Switch Input (Only in "Switch" mode, type "Normal switch" and doubleclick and longpress events)
 	* P001 Switch input - Switch
 	* P009 Switch input - MCP23017
 	* P019 Switch input - PCF8574
