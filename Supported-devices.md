@@ -33,30 +33,47 @@ You can enable extension boards in the unit setting page.
 
 * Analog Input
 	* P002 Analog input - internal
-	* P060 Analog input - MCP3221
-	* P025 Analog input - ADS1115
 	* P007 Analog input - PCF8591
+	* P025 Analog input - ADS1115
+	* P033 Generic - Dummy Device
+	* P060 Analog input - MCP3221
 
 * Pulse Counter
 	* P003 Generic - Pulse counter
 
 * Gasses
-	* P049 Gases - CO2 MH-Z19
- 	* P090 Gases - CCS811 TVOC/eCO2
+	* P049 Gasses - CO2 MH-Z19
+ 	* P052 Gasses - CO2 Senseair
  	* P083 Gasses - SGP30
+ 	* P090 Gasses - CCS811 TVOC/eCO2
 
 * Environment (Temperature, pressure, humidity)
-	* P006 Environment - BMP085/180
-	* P028 Environment - BMx280
-	* P005 Environment - DHT11/12/22 SONOFF2301/7021
-	* P034 Environment - DHT12 (I2C)
 	* P004 Environment - DS18b20
-	* P024 Environment - MLX90614
-	* P032 Environment - MS5611 (GY-63)
-	* P031 Environment - SHT1X
+	* P005 Environment - DHT11/12/22 SONOFF2301/7021
+	* P006 Environment - BMP085/180
 	* P014 Environment - SI7021/HTU21D
+	* P024 Environment - MLX90614
+	* P028 Environment - BMx280
+	* P031 Environment - SHT1X
+	* P032 Environment - MS5611 (GY-63)
+	* P034 Environment - DHT12 (I2C)
 	* P039 Environment - Thermocouple
 	* P033 Generic - Dummy Device
+
+* Light strength sensors
+	* P010 Light/Lux - BH1750
+	* P015 Light/Lux - TSL2561
+	* P074 Light/Lux - TSL2591
+
+* Distance sensors (lidar/ultrasonic)
+	* P013 Position - HC-SR04, RCW-0001, etc.
+	* P110 Distance - VL53L0X (200cm)
+	* P133 Distance - VL53L1X (400cm)
+
+* Dust sensors
+	* P018 Dust - Sharp GP2Y10
+	* P053 Dust - PMSx003 / PMSx003ST
+	* P056 Dust - SDS011/018/198
 
 * P1 Energy Meter (Dutch energy meters, read: http://www.esp8266thingies.nl/)
 	* P044 Communication - P1 Wifi Gateway
