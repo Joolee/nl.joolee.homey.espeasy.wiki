@@ -52,6 +52,7 @@ You can enable extension boards in the unit setting page.
 	* P005 Environment - DHT11/12/22 SONOFF2301/7021
 	* P006 Environment - BMP085/180
 	* P014 Environment - SI7021/HTU21D
+	* P016 Environment - BME680
 	* P024 Environment - MLX90614
 	* P028 Environment - BMx280
 	* P031 Environment - SHT1X
