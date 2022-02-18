@@ -20,11 +20,12 @@ Before listing what _is_ collected, let's list what stuff I'm explicitly NOT col
 # What IS being collected
 An up-to-date list of collected 'dimensions' is kept in: [this file](https://github.com/Joolee/nl.joolee.homey.espeasy/blob/master/lib/telemetryDimensions.json)
 
-Aside from this:
+Aside from that list:
 * The first two bytes of a four bytes of your IP address are logged by Matomo
 * My webserver runs default NGINX logging and keeps the data (which includes your full IP address) for two weeks
 * A unique ID is created by the app and kept on Homey. It is used to prevent counting things multiple times.
   * The ID is only used by this app and cannot be linked to anybody without access to all Homeys (I don't even think Athom has that kind of access)
+* On an app crash, Homey will automatically send a diagnostics rapport (this is the case for all apps installed through the official store)
 
 If you have any questions about the use of a value or the telemetry in general, drop me a message on the [Homey forums](https://community.athom.com/t/esp-easy/30381)
 
