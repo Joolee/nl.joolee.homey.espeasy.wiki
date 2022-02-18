@@ -9,10 +9,10 @@ Before listing what _is_ collected, let's list what stuff I'm explicitly NOT col
 * Device / task / any names that you are able to customize in either Homey, the ESP unit or your network
 * Personal identifiable information
   * Like MAC address, Wifi information, Homey ID, User data and other stuff
-  * A (semi) unique identifier is created by the app for your Homey. It is only used by this app and cannot be linked to anybody without access to all Homeys (I don't even think Athom has that kind of access)
+  * Note: A (semi) unique identifier is created by the app for your Homey. It is only used by this app and cannot be linked to anybody without access to all Homeys (I don't even think Athom has that kind of access)
 * Full IP address
   * Matomo's privacy features are used with default settings; Only the first two bytes of the (four byte) IP address is kept
-  * The webserver does keep it's logs (with full IP address) for a default of 14 days
+  * Note: The webserver does keep it's logs (with full IP address) for a default of 14 days
 * Sensor values
 * Flowcard use
 * GPIO usage
