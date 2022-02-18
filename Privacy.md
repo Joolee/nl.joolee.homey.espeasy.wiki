@@ -32,6 +32,10 @@ Information is send at these events:
 * A simple *ping* once a day
 * Telemetry update once per week (all values)
 
+# How long is data being kept
+Full IP address is kept for at most two weeks (after which, my NGINX logs are rotated)
+I don't have a firm grasp on the workings of Matomo yet. I plan on keeping detailed information for a year, after which only cumulative data is kept. Keeping cumulative data is only for my own curiosity about changing stats over longer periods of time so if I can't figure out how that works, all data will be removed after roughly a year of being collected.
+
 # Who does the logging and how is it done?
 Let's be honest, nobody likes being tracked. That's why I try keep the data collected to a minimum. Instead of sending all logging data to the likes of Google or other cloud services, I perform the data collection myself.
 The collection is done by the open source [Matomo](https://matomo.org/) software (formerly known as Piwik) on a personal VPS running at TransIP.
