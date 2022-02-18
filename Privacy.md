@@ -2,7 +2,7 @@
 Since version 1.11.0, some basic telemetry data is collected by the app.
 
 # Why is telemetry collected
-The telemetry is collected to be able to focus development on features that are actually being used. I'm not interested in any other data
+The telemetry is collected to be able to focus development on features that are actually being used. I'm not interested in any other data.
 
 # What is NOT being collected
 Before listing what _is_ collected, let's list what stuff I'm explicitly NOT collecting
