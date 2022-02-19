@@ -40,7 +40,7 @@ In the most simple form, this is a mapping of an ESP Easy 'value' to a Homey cap
 * `name` [String] is mandatory, should match the 'value' name used in taskTypes. The name can be made up and can be changed after release. Recommended to use the same name as the value name in ESP Easy.
 * `capability` [String] or [Function]
   * [String] the exact capability name used to show this value to the user
-  * [Function] gets one parameter `capability`. A function called to `filter` the object in allCapabilities.json and all custom capabilities
+  * [Function] gets one parameter `capability`. This function is called to `filter` the object in allCapabilities.json and all custom capabilities for compatibility with this value
     * Example: `cap => !cap.setable && cap.getable && cap.type == "number"`
     * The filtered capabilities are shown to the user for selection during pairing
 * `modifier` [Function] gets one parameter `value` every time Homey receives a new value from ESP Easy and can return a modified value before it is stored in Homey
