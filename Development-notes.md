@@ -1,10 +1,3 @@
-# Creating new capabilities
-* Create the capability in .homeycompose/capabilities
-* For measure_ capabilities:
-  * Add a trigger flowcard in .homeycompose/flow/trigger. It will automagically be called
-  * Make sure all drivers with compatible values are listed in the '$filter' property of the trigger
-    * Drivers of note: pulse_counter, input_analog
-
 # Creating a new sensor driver
 * Copy an existing driver that comes closest to the new one
 * For the icon, preferable use the same style as Athom does. For most drivers, it's possible to copy or modify a capability icon
@@ -14,6 +7,13 @@
 * Set the driver name in driver.compose.json
 
 Adding a new driver makes the app version number to go up by one 'minor' version.
+
+## Creating new capabilities
+* Create the capability in .homeycompose/capabilities
+* For measure_ capabilities:
+  * Add a trigger flowcard in .homeycompose/flow/trigger. It will automagically be called
+  * Make sure all drivers with compatible values are listed in the '$filter' property of the trigger
+    * Drivers of note: pulse_counter, input_analog
 
 # Sensor driver `driver.js` syntax
 A new driver or device can very quickly be added if you understand the driver.js file. Here is where the connection between the ESP Easy devices (tasks and their values) and Homey devices (drivers and their capabilities) are made.
