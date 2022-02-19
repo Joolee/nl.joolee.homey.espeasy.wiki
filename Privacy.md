@@ -33,8 +33,9 @@ If you have any questions about the use of a value or the telemetry in general, 
 Information is send at these events:
 * On app start (all values)
 * On adding and removing a device or unit (device/'task'/unit information)
-* A simple *ping* once a day
+* A simple *ping* once a day and on app close
 * Telemetry update once per week (all values)
+* On memwarn en cpuwarn with the amount of previous warnings and configured maximum warnings
 
 # How long is data being kept
 Full IP address is kept for at most two weeks (after which, my NGINX logs are rotated)
