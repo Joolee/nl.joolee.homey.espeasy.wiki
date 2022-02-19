@@ -21,6 +21,7 @@ Before listing what _is_ collected, let's list what stuff I'm explicitly NOT col
 An up-to-date list of collected 'dimensions' is kept in: [this file](https://github.com/Joolee/nl.joolee.homey.espeasy/blob/master/lib/telemetryDimensions.json)
 
 Aside from that list:
+* Homey language
 * The first two bytes of a four bytes of your IP address are logged by Matomo
 * My webserver runs default NGINX logging and keeps the data (which includes your full IP address) for two weeks
 * A unique ID is created by the app and kept on Homey. It is used to prevent counting things multiple times.
