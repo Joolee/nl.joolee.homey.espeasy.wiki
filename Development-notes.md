@@ -1,2 +1,6 @@
 # Creating new capabilities
-Make sure any input devices have compatible 'capability_changed' definitions in their driver.flow.compose.json file. A user can select the new capability as a display option when adding the device. Check the this.values.capability value in driver.js to find out what capabilities are considered compatible.
+* Create the capability in .homeycompose/capabilities
+* For measure_ capabilities:
+  * Add a trigger flowcard in .homeycompose/flow/trigger. It will automagically be called
+  * Make sure all drivers with compatible values are listed in the '$filter' property of the trigger
+    * Drivers of note: pulse_counter, input_analog
