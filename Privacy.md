@@ -18,7 +18,7 @@ Before listing what _is_ collected, let's list what stuff I'm explicitly NOT col
 * GPIO usage
 
 # What IS being collected
-An up-to-date list of collected 'dimensions' is kept in: [this file](https://github.com/Joolee/nl.joolee.homey.espeasy/blob/master/lib/telemetryDimensions.json)
+An up-to-date list of collected 'dimensions' is kept in: [this file](https://github.com/Joolee/nl.joolee.homey.espeasy/blob/master/assets/json/telemetryDimensions.json)
 
 Aside from that list:
 * Homey language
