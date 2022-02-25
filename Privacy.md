@@ -27,6 +27,7 @@ Aside from that list:
 * A unique ID is created by the app and kept on Homey. It is used to prevent counting things multiple times.
   * The ID is only used by this app and cannot be linked to anybody without access to all Homeys
 * On an app crash, Homey will automatically send a diagnostics rapport (this is the case for all apps installed through the official store)
+* Errors logged by the app (This less information then send by a diagnostics report)
 
 If you have any questions about the use of a value or the telemetry in general, drop me a message on the [Homey forums](https://community.athom.com/t/esp-easy/30381)
 
